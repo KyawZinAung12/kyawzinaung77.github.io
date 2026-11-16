@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Form</title>
+    </head>
+    <body>
+        <h1>Form Lessons</h1>
+
+        <form action="register.html" method="POST">
+
+            <div>
+                <label for="photo">Photo</label><br>
+                <input type="file" id="photo" name="profile">
+            </div>
+            <br>
+            <div>
+                <label for="name">Name</label> <br>
+                <input type="text" id="name" name="name">
+            </div>
+            <br>
+            <div>
+                <label for="email">Email</label> <br>
+                <input type="email" id="email" name="email">
+            </div>
+            <br>
+            <div>
+                <label for="age">Age</label> <br>
+                <input type="number" id="age" step="1" min="1" max="18"
+                    name="age">
+            </div>
+            <br>
+            <div>
+                <label for>Gender</label> <br>
+
+                <input type="radio" id="male" name="gender">
+                <label for="male">Male</label>
+
+                <input type="radio" id="female" name="gender">
+                <label for="female">Female</label>
+            </div>
+
+            <br>
+            <div>
+                <label for>Hobbies</label> <br>
+
+                <input type="checkbox" id="read" name="hobbies">
+                <label for="read">Reading</label>
+                <br>
+
+                <input type="checkbox" id="travel" name="hobbies">
+                <label for="travel">Traveling</label>
+
+                <br>
+
+                <input type="checkbox" id="garden" name="hobbies">
+                <label for="garden">Gardening</label>
+            </div>
+
+            <br>
+
+            <div>
+                <label for>Education</label> <br>
+
+                <select name="education">
+                    <option value="0">Choose One Education</option>
+                    <option value="Graduated">Graduated</option>
+                    <option value="Undergraduate">Undergraduate</option>
+                    <option value="Postgraduate">Postgraduate</option>
+                </select>
+
+            </div>
+
+            <div>
+                <label for="address">Address</label> <br>
+                <textarea name="address" id="address"></textarea>
+            </div>
+
+            <!-- <fieldset>
+            <legend>Rules</legend>
+            <ul>
+                <li>This is First Rule.</li>
+                <li>This is Second Rule.</li>
+                <li>This is Third Rule.</li>
+            </ul>
+        </fieldset> -->
+
+            <br>
+            <button type="submit">Register</button>
+
+        </form>
+
+        <nav></nav>
+        <header></header>
+        <footer></footer>
+        <main></main>
+        <section></section>
+
+        <a href="#main">Home</a> | <a href="#about">About</a> 
+
+
+        <section id="main">
+            <p>This is Target Value</p>
+        </section>
+
+        <section id="about">
+            <p>Our About</p>
+        </section>
+    </body>
+</html>
