@@ -1,0 +1,22 @@
+h1{
+    /* text/keyword */
+    /* color: red; */
+
+    /* Hex Code */
+    /* 0 to 9 -> a to f */
+    /* r g b  */
+    /* color: #ff0000; */
+
+    /* short hex code */
+    /* color: #f00; */
+
+    /* rgb */
+    /* 0 to 255 */
+    /* color: rgb(255, 0, 0); */
+
+
+    /* rgba */
+    color: rgba(255, 0, 0, 1);
+    text-align: center;
+    font-size: 96px;
+}

@@ -1,0 +1,68 @@
+/* Universal Selector */
+/* *{
+    color: blue;
+} */
+
+/* Tag Selector / Element Selector */
+h1{
+    color: red;
+    text-align: center;
+}
+
+/* Attribute Selector */
+a[title="google"]{
+    color: green;
+}
+
+/* ID selector */
+
+#idSelector{
+    color: yellow;
+}
+
+/* Class Selector */
+.classSelector{
+    color: orange;
+    font-size: 20px;
+}
+
+/* desc selector */
+#desc a{
+    color: red;
+} 
+
+
+/* child selector */
+
+#child>a{
+    color: green;
+}
+
+/* pseudo selector */
+
+a:link{
+    color: blue;
+    text-decoration: none;
+}
+
+a:hover{
+    color: red;
+}
+
+a:active{
+    color: green;
+}
+
+a:visited{
+    color: brown;
+}
+
+/* Target */
+
+p:target{
+    color: red;
+    text-transform: uppercase;
+    line-height: 40px;
+    word-spacing: 30px;
+    letter-spacing: 10px;
+}

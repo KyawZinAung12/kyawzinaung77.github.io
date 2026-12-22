@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="register.css">
+</head>
+<body id="myBody">
+    <h1 id="title">Student Register</h1>
+
+    <form action="" id="myForm">
+        <label for="name">Name</label>
+        <input type="text" id="name" placeholder="Enter Your Name" > <br> <br>
+
+        <label for="email">Email</label>
+        <input type="email" id="email" placeholder="Enter Your Email"> <br> <br>
+
+        <label for="phone">Phone</label>
+        <input type="number" id="phone" placeholder="09*******"> <br> <br>
+
+
+        <label for="">Gender</label> <br>
+        <input type="radio" id="male" value="Male" name="gender">
+        <label for="male">Male</label>
+
+        <input type="radio" id="female" value="Female" name="gender">
+        <label for="female">Female</label> <br><br>
+
+        <label for="hobbies">Hobbies</label> <br>
+        <input type="checkbox" id="hobbies" value="Reading" name="hobbies">
+        <label for="hobbies">Reading</label> <br>
+
+        <input type="checkbox" id="swimming" value="Swimming" name="hobbies">
+        <label for="swimming">Swimming</label> <br>
+
+        <input type="checkbox" value="Cooking" name="hobbies" id="cooking" disabled>
+        <label for="cooking">Cooking</label> <br>
+
+        <input type="checkbox" name="hobbies" id="travelling" value="Travelling">
+        <label for="travelling">Travelling</label> <br> <br>
+
+        <label for="education">Education</label> <br>
+        <select name="education" id="education">
+            <option value="0">Choose One Education</option>
+            <option value="1">First Year</option>
+            <option value="2">Second Year</option>
+            <option value="3">Third Year</option>
+            <option value="4">Fourth Year</option>
+            <option value="5">Final Year</option>
+        </select>
+        <br> <br>
+
+        <label for="">Rules</label>
+        <ul>
+            <li>This is First Rule.</li>
+            <li>This is Second Rule.</li>
+            <li>This is Third Rule.</li>
+            <li>This is Fourth Rule.</li>
+            <li>This is Fifth Rule.</li>
+            <li>This is Sixth Rule.</li>
+            <li>This is Seventh Rule.</li>
+        </ul>
+
+
+        <label for="">Address</label>
+        <textarea name="address" id="address" placeholder="Enter Your Address"></textarea> <br>
+
+
+        <p></p>
+        <div id="thank_you">Thank You</div>
+        <p></p>
+
+
+        <button type="button" class="register">Register</button>
+
+
+
+
+    </form>
+</body>
+</html>
